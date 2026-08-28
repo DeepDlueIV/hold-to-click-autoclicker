@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.worktrees/
+build/
+dist/
+*.log
+auto_clicker_config.json
